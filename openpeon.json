@@ -1,0 +1,80 @@
+{
+  "cesp_version": "1.0",
+  "name": "luckapracuje",
+  "display_name": "Luckapracuje.cz",
+  "version": "1.0.0",
+  "categories": {
+    "session.start": {
+      "sounds": [{ "file": "sounds/ach-boze.mp3", "label": "Ach bože" }]
+    },
+    "task.acknowledge": {
+      "sounds": [
+        {
+          "file": "sounds/najs.mp3",
+          "label": "Najs"
+        },
+        {
+          "file": "sounds/tyvole.mp3",
+          "label": "Ty vole"
+        },
+        {
+          "file": "sounds/kokot.mp3",
+          "label": "Kokot"
+        }
+      ]
+    },
+    "task.complete": {
+      "sounds": [
+        {
+          "file": "sounds/to-je-masivni-uspech.mp3",
+          "label": "To je masivní úspěch"
+        },
+        {
+          "file": "sounds/magic.mp3",
+          "label": "Magic"
+        }
+      ]
+    },
+    "task.error": {
+      "sounds": [
+        {
+          "file": "sounds/ty-vole-to-je-takova-sracka.mp3",
+          "label": "Ty vole to je taková sračka"
+        },
+        {
+          "file": "sounds/na-to-ti-seru-z-vysoka.mp3",
+          "label": "Na to ti seru z vysoka"
+        },
+        {
+          "file": "sounds/co-to-je-za-blbost.mp3",
+          "label": "Co to je za blbost"
+        }
+      ]
+    },
+    "user.spam": {
+      "sounds": [
+        {
+          "file": "sounds/ja-se-fakt-poseru-ty-jo.mp3",
+          "label": "Já se fakt poseru ty jo"
+        }
+      ]
+    },
+    "resource.limit": {
+      "sounds": [
+        {
+          "file": "sounds/dosla-mi-cokolada.mp3",
+          "label": "Došla mi čokoláda"
+        }
+      ]
+    }
+  },
+  "category_aliases": {
+    "greeting": "session.start",
+    "acknowledge": "task.acknowledge",
+    "complete": "task.complete",
+    "error": "task.error",
+    "permission": "input.required",
+    "resource_limit": "resource.limit",
+    "annoyed": "user.spam"
+  }
+}
