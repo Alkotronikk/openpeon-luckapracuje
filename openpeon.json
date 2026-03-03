@@ -2,20 +2,37 @@
   "cesp_version": "1.0",
   "name": "luckapracuje",
   "display_name": "Luckapracuje.cz",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "categories": {
     "session.start": {
-      "sounds": [{ "file": "sounds/ach-boze.mp3", "label": "Ach bože" }]
+      "sounds": [
+        {
+          "file": "sounds/ach-boze.mp3",
+          "label": "Ach bože"
+        },
+        {
+          "file": "sounds/ja-se-fakt-poseru-ty-jo.mp3",
+          "label": "Já se fakt poseru ty jo"
+        }
+      ]
     },
     "task.acknowledge": {
       "sounds": [
         {
-          "file": "sounds/najs.mp3",
-          "label": "Najs"
-        },
-        {
           "file": "sounds/tyvole.mp3",
           "label": "Ty vole"
+        },
+        {
+          "file": "sounds/wtf.mp3",
+          "label": "Wtf"
+        },
+        {
+          "file": "sounds/prosim-ty-vole.mp3",
+          "label": "Prosim ty vole"
+        },
+        {
+          "file": "sounds/wtf-ty-vole-co-to-je-proste.mp3",
+          "label": "Wtf ty vole co to je prostě"
         },
         {
           "file": "sounds/kokot.mp3",
@@ -32,6 +49,10 @@
         {
           "file": "sounds/magic.mp3",
           "label": "Magic"
+        },
+        {
+          "file": "sounds/najs.mp3",
+          "label": "Najs"
         }
       ]
     },
